@@ -1,0 +1,13 @@
+.div_Carte {
+  width: 350px;
+  height: 400px;
+  border-style: inset;
+  margin: 10px;
+  gap: 5px;
+  text-align: center;
+  transition: 10ms;
+}
+
+.div_Carte:hover {
+  border-style: groove;
+}
